@@ -90,7 +90,7 @@ for (const trigger of document.querySelectorAll('[data-title], [data-profile], [
     action.hidden = !destination && !profile;
     if (!action.hidden) {
       action.href = profile ? '#contact' : destination;
-      action.textContent = profile ? 'Get in touch' : slug ? 'View team repository' : trigger.dataset.section ? 'Go to section' : trigger.dataset.title === 'Email' ? 'Compose email' : trigger.dataset.preview ? 'View certificate PDF' : 'Open ' + trigger.dataset.title;
+      action.textContent = profile ? 'Get in touch' : slug ? 'View repository' : trigger.dataset.section ? 'Go to section' : trigger.dataset.title === 'Email' ? 'Compose email' : trigger.dataset.preview ? 'View certificate PDF' : 'Open ' + trigger.dataset.title;
       action.target = profile || trigger.dataset.section || trigger.protocol === 'mailto:' ? '_self' : '_blank';
       action.rel = 'noopener';
     }
