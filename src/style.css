@@ -3852,3 +3852,235 @@ h1 em {
     transition: none;
   }
 }
+/* ===== FINAL CYBERPUNK HUD PORTRAIT FRAME ===== */
+
+.portrait-shell {
+  border: 1px solid rgba(85, 223, 242, .42);
+  border-radius: 24px;
+  background: linear-gradient(145deg, #101b30, #030610 72%);
+  box-shadow:
+    0 0 20px rgba(85, 223, 242, .20),
+    0 0 48px rgba(167, 139, 250, .16),
+    inset 0 0 22px rgba(85, 223, 242, .08);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+/* Cyan + purple rotating energy ring */
+.portrait-shell::before {
+  background: conic-gradient(
+    from var(--angle, 0deg),
+    transparent 0deg,
+    #55dff2 65deg,
+    #a78bfa 145deg,
+    transparent 205deg,
+    #55dff2 285deg,
+    transparent 360deg
+  );
+  animation: orbit 7s linear infinite;
+}
+
+/* Four futuristic HUD corner brackets */
+.portrait-shell::after {
+  inset: 5px;
+  border: none;
+  border-radius: 17px;
+  clip-path: none;
+  background:
+    linear-gradient(#55dff2, #55dff2) left top / 34px 2px no-repeat,
+    linear-gradient(#55dff2, #55dff2) left top / 2px 34px no-repeat,
+    linear-gradient(#a78bfa, #a78bfa) right top / 34px 2px no-repeat,
+    linear-gradient(#a78bfa, #a78bfa) right top / 2px 34px no-repeat,
+    linear-gradient(#a78bfa, #a78bfa) left bottom / 34px 2px no-repeat,
+    linear-gradient(#a78bfa, #a78bfa) left bottom / 2px 34px no-repeat,
+    linear-gradient(#55dff2, #55dff2) right bottom / 34px 2px no-repeat,
+    linear-gradient(#55dff2, #55dff2) right bottom / 2px 34px no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Keep the original portrait and crop untouched */
+.portrait-shell .portrait {
+  position: relative;
+  z-index: 1;
+}
+
+.portrait-shell .portrait img {
+  filter: none !important;
+}
+
+/* Status label above the frame */
+.portrait-shell .orbit-label {
+  z-index: 4;
+  border-color: rgba(85, 223, 242, .55);
+  color: #a9f3ff;
+  box-shadow: 0 0 16px rgba(85, 223, 242, .22);
+}
+
+/* Subtle 3D interaction */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .portrait-shell:hover {
+    transform: perspective(900px) rotateY(-3deg) rotateX(2deg) translateY(-4px);
+    box-shadow:
+      0 0 30px rgba(85, 223, 242, .30),
+      0 0 65px rgba(167, 139, 250, .24),
+      inset 0 0 25px rgba(85, 223, 242, .12);
+  }
+}
+
+/* Mobile and accessibility */
+@media (max-width: 740px) {
+  .portrait-shell {
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portrait-shell,
+  .portrait-shell::before {
+    animation: none !important;
+    transition: none !important;
+  }
+  .portrait-shell:hover {
+    transform: none !important;
+  }
+}
+
+
+/* ===== MOBILE FULL NAME VISIBILITY FIX ===== */
+@media (max-width: 740px) {
+  .hero h1 {
+    width: 100%;
+    max-width: 100%;
+    overflow: visible !important;
+  }
+
+  .hero-name {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    white-space: normal !important;
+    overflow: visible !important;
+    font-size: clamp(1.75rem, 8vw, 2.4rem) !important;
+    letter-spacing: -0.045em !important;
+    line-height: 1.12 !important;
+    text-align: left;
+  }
+
+  .hero-name .cyber-name-line {
+    display: block !important;
+    white-space: normal !important;
+    max-width: 100%;
+    overflow: visible;
+  }
+
+  .hero-name em.cyber-name-line {
+    font-size: .9em;
+    letter-spacing: -0.045em !important;
+  }
+}
+
+
+/* iPhone Safari – Keep surname visible in normal state */
+@media (max-width: 740px) {
+  .hero-name {
+    line-height: 0.95 !important;
+  }
+
+  .hero-name > br {
+    display: block;
+    content: "";
+    margin-bottom: -5px;
+  }
+
+  .hero-name em.cyber-name-line {
+    margin-top: -5px !important;
+  }
+}
+
+  .hero-name em.cyber-name-line .name-letter {
+    -webkit-text-fill-color: #a78bfa !important;
+    color: #a78bfa !important;
+  }
+
+  /* Mobile – Bigger name with tighter spacing */
+@media (max-width: 740px) {
+  .hero-name {
+    font-size: clamp(2rem, 9.2vw, 2.7rem) !important;
+    line-height: 0.92 !important;
+    letter-spacing: -0.045em !important;
+  }
+
+  .hero-name .cyber-name-line {
+    line-height: 0.95 !important;
+  }
+
+  .hero-name em.cyber-name-line {
+    font-size: 0.95em !important;
+    margin-top: -7px !important;
+  }
+}
+
+/* Mobile – Large cyber name, minimal line gap */
+@media (max-width: 740px) {
+  .hero-name {
+    display: block !important;
+    font-size: clamp(2.4rem, 10.5vw, 3rem) !important;
+    line-height: 0.82 !important;
+    letter-spacing: -0.05em !important;
+  }
+
+  .hero-name > br {
+    display: block !important;
+    height: 0 !important;
+    line-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .hero-name .cyber-name-line {
+    display: block !important;
+    line-height: 0.85 !important;
+  }
+
+  .hero-name em.cyber-name-line {
+    font-size: 1em !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+/* Mobile – Force compact two-line name */
+@media (max-width: 740px) {
+  .hero-name {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0 !important;
+    font-size: clamp(2.5rem, 11vw, 3.1rem) !important;
+    line-height: 1 !important;
+  }
+
+  .hero-name > br {
+    display: none !important;
+  }
+
+  .hero-name .cyber-name-line {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 0.82 !important;
+    height: auto !important;
+  }
+
+  .hero-name em.cyber-name-line {
+    font-size: 1em !important;
+    transform: translateY(-5px);
+  }
+}
+
+/* Mobile – Adjust name line spacing */
+@media (max-width: 740px) {
+  .hero-name {
+    gap: 12px !important;
+  }
+}

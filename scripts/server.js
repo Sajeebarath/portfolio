@@ -33,4 +33,5 @@ createServer(async (request, response) => {
     if (!response.headersSent) response.writeHead(500);
     response.end();
   }
-}).listen(port, '127.0.0.1', () => console.log('Portfolio: http://localhost:' + port));
+}).listen(port, '0.0.0.0', () => console.log('Portfolio: http://localhost:' + port));
+
