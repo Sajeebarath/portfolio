@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17200d"/><stop offset="1" stop-color="#273014"/></linearGradient>
+ <linearGradient id="l"><stop stop-color="#e4f879"/><stop offset="1" stop-color="#71e6a0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<g stroke="#d6ef78" opacity=".08"><path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960M100 0V540M200 0V540M300 0V540M400 0V540M500 0V540M600 0V540M700 0V540M800 0V540M900 0V540"/></g>
+<circle cx="490" cy="250" r="180" fill="#c8f36a" opacity=".1" filter="url(#glow)"/>
+<rect x="115" y="90" width="730" height="330" rx="22" fill="#202b17" stroke="#617b38" stroke-width="2"/>
+<path d="M190 350V145M190 350H780" fill="none" stroke="#d6e7a0" stroke-width="3"/>
+<g stroke="#8aa65b" opacity=".4"><path d="M190 200H780M190 275H780M340 145V350M490 145V350M640 145V350"/></g>
+<path d="M210 325C290 290 330 235 410 250S535 300 610 220 710 190 765 155" fill="none" stroke="url(#l)" stroke-width="4" stroke-dasharray="8 8"/>
+<g fill="#d9fa7b">
+ <circle cx="270" cy="300" r="8"/><circle cx="300" cy="280" r="7"/><circle cx="340" cy="270" r="9"/><circle cx="380" cy="245" r="7"/>
+ <circle cx="455" cy="270" r="8"/><circle cx="490" cy="285" r="7"/><circle cx="530" cy="260" r="9"/>
+</g>
+<g fill="#70e5a0">
+ <circle cx="590" cy="220" r="8"/><circle cx="630" cy="205" r="8"/><circle cx="665" cy="190" r="7"/><circle cx="710" cy="180" r="9"/><circle cx="750" cy="155" r="8"/>
+</g>
+<text x="480" y="125" fill="#e8f7bc" font-family="Arial" font-size="19" letter-spacing="4" text-anchor="middle">PRINCIPAL COMPONENT ANALYSIS</text>
+<text x="490" y="390" fill="#a9c77a" font-family="Arial" font-size="15" text-anchor="middle">PC1  →  EXPLAINED VARIANCE</text>
+<text x="75" y="475" fill="#f1ffd8" font-family="Arial" font-size="34" font-weight="700" letter-spacing="4">MUSHROOM ANALYSIS</text>
+<text x="78" y="505" fill="#b8d77b" font-family="Arial" font-size="15" letter-spacing="3">MACHINE LEARNING / PCA / DATA VISUALISATION</text>
+</svg>

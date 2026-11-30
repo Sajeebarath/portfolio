@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061918"/><stop offset=".55" stop-color="#10332b"/><stop offset="1" stop-color="#07141b"/></linearGradient>
+ <linearGradient id="green"><stop stop-color="#8affae"/><stop offset="1" stop-color="#00c8a2"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="15"/></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<circle cx="285" cy="260" r="190" fill="#38ff9c" opacity=".1" filter="url(#glow)"/>
+<g stroke="#6af4a7" opacity=".08"><path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960M100 0V540M200 0V540M300 0V540M400 0V540M500 0V540M600 0V540M700 0V540M800 0V540M900 0V540"/></g>
+<rect x="65" y="65" width="830" height="355" rx="22" fill="#0b2625" stroke="#4bba86" stroke-opacity=".55"/>
+<path d="M65 119H895" stroke="#5be8a1" stroke-opacity=".25"/>
+<circle cx="96" cy="92" r="5" fill="#ff8795"/><circle cx="116" cy="92" r="5" fill="#ffd071"/><circle cx="136" cy="92" r="5" fill="#75f3a7"/>
+<text x="170" y="98" fill="#b4e9cb" font-size="14" font-family="Arial" letter-spacing="3">SOC / EVENT MONITORING CENTER</text>
+<circle cx="280" cy="260" r="115" fill="none" stroke="#287a59" stroke-width="2"/>
+<circle cx="280" cy="260" r="82" fill="none" stroke="#287a59" stroke-width="2"/>
+<circle cx="280" cy="260" r="48" fill="none" stroke="#287a59" stroke-width="2"/>
+<path d="M165 260H395M280 145V375" stroke="#368a64" stroke-width="1.5"/>
+<path d="M280 260L365 195A108 108 0 0 1 388 260Z" fill="#55f5a0" opacity=".16"/>
+<path d="M280 260L365 195" stroke="#86ffb1" stroke-width="3"/>
+<circle cx="365" cy="195" r="9" fill="#ffcb68"/><circle cx="365" cy="195" r="21" fill="#ffcb68" opacity=".2"/>
+<circle cx="210" cy="310" r="6" fill="#68f6a5"/><circle cx="320" cy="225" r="6" fill="#68f6a5"/>
+<text x="280" y="405" fill="#83cba2" text-anchor="middle" font-size="12" font-family="Arial" letter-spacing="2">LIVE EVENT RADAR</text>
+<g>
+ <rect x="455" y="155" width="395" height="72" rx="12" fill="#153b30" stroke="#c68c4e" stroke-opacity=".65"/>
+ <circle cx="485" cy="191" r="10" fill="#ffbd63"/>
+ <text x="510" y="185" fill="#e6ffe9" font-size="16" font-family="Arial">FAILED LOGIN BURST</text>
+ <text x="510" y="207" fill="#94c9a7" font-size="12" font-family="Arial">MULTIPLE ATTEMPTS / ALERT E-009</text>
+ <rect x="455" y="245" width="395" height="72" rx="12" fill="#12382e" stroke="#3c9b6c"/>
+ <circle cx="485" cy="281" r="10" fill="#6df5a5"/>
+ <text x="510" y="275" fill="#e6ffe9" font-size="16" font-family="Arial">AUTHENTICATION EVENT</text>
+ <text x="510" y="297" fill="#94c9a7" font-size="12" font-family="Arial">SOURCE LOG / INVESTIGATION TIMELINE</text>
+</g>
+<path d="M455 355h55l18-20 22 20h60l24-32 25 32h190" fill="none" stroke="url(#green)" stroke-width="4" stroke-linejoin="round"/>
+<text x="75" y="475" fill="#edfff3" font-size="35" font-weight="bold" font-family="Arial" letter-spacing="5">MINI SOC</text>
+<text x="78" y="505" fill="#78dba2" font-size="14" font-family="Arial" letter-spacing="3">DETECTION / ALERTS / INVESTIGATION</text>
+</svg>

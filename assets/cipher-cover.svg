@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#21140e"/><stop offset=".55" stop-color="#3a2417"/><stop offset="1" stop-color="#17131a"/></linearGradient>
+ <linearGradient id="orange"><stop stop-color="#ffe09b"/><stop offset="1" stop-color="#ff854d"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<circle cx="635" cy="245" r="190" fill="#ff9b4b" opacity=".13" filter="url(#glow)"/>
+<g stroke="#ffc078" opacity=".07"><path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960M100 0V540M200 0V540M300 0V540M400 0V540M500 0V540M600 0V540M700 0V540M800 0V540M900 0V540"/></g>
+<rect x="70" y="85" width="420" height="315" rx="19" fill="#352317" stroke="#d28b4e" stroke-opacity=".6"/>
+<path d="M70 137H490" stroke="#d28b4e" stroke-opacity=".35"/>
+<circle cx="100" cy="111" r="5" fill="#ff8c8c"/><circle cx="120" cy="111" r="5" fill="#ffd071"/><circle cx="140" cy="111" r="5" fill="#a5e8a5"/>
+<text x="170" y="117" fill="#f3c48e" font-family="Arial" font-size="13" letter-spacing="2">FORENSIC CASE / LOG 04</text>
+<g font-family="monospace" font-size="15">
+ <text x="105" y="190" fill="#ffbd79">22:14:08  packet captured</text>
+ <text x="105" y="232" fill="#e8d0ae">22:14:12  FTP request</text>
+ <text x="105" y="274" fill="#ff9465">22:14:16  credential found</text>
+ <text x="105" y="316" fill="#b8dfbd">22:14:20  evidence saved</text>
+</g>
+<path d="M105 345H445" stroke="#b67a45" stroke-dasharray="4 8"/>
+<circle cx="655" cy="230" r="112" fill="#2f2118" stroke="url(#orange)" stroke-width="13"/>
+<circle cx="655" cy="230" r="76" fill="none" stroke="#ffcc83" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M733 309l94 94" stroke="#ffb96b" stroke-width="27" stroke-linecap="round"/>
+<path d="M620 230l24 24 47-54" fill="none" stroke="#fff2d4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="765" y="112" width="100" height="56" rx="10" fill="#4a2b1a" stroke="#f5a65e"/>
+<text x="815" y="146" fill="#ffe2b9" font-family="Arial" font-size="14" text-anchor="middle">EVIDENCE</text>
+<path d="M765 180h95M765 194h65" stroke="#bb8756" stroke-width="3" stroke-linecap="round"/>
+<text x="75" y="465" fill="#fff0dc" font-family="Arial" font-size="35" font-weight="bold" letter-spacing="4">CIPHERNEST CTF</text>
+<text x="78" y="500" fill="#e8a66a" font-family="Arial" font-size="14" letter-spacing="3">DIGITAL FORENSICS / PACKET ANALYSIS</text>
+</svg>

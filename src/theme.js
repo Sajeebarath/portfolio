@@ -52,24 +52,33 @@ for (const link of document.querySelectorAll('a[download]')) {
 const popup = document.querySelector('#popover');
 const photo = popup.querySelector('.popphoto');
 const action = popup.querySelector('.poplink');
-// Use one preview for each destination, including alternate links to the same profile.
-const destinations = new Map();
-for (const item of document.querySelectorAll('a[data-title]')) destinations.set(item.href, item);
-for (const link of document.querySelectorAll('a[href]:not([download]):not([data-title])')) {
-  const original = destinations.get(link.href);
-  if (original) {
-    Object.assign(link.dataset, original.dataset);
-  } else {
-    link.dataset.title = link.textContent.trim();
-    link.dataset.note = link.hash && link.origin === location.origin
-      ? 'Jump to this section of my portfolio.' : 'Continue to ' + link.dataset.title + '.';
-    if (link.getAttribute('href').startsWith('#')) link.dataset.section = 'true';
-  }
-  link.setAttribute('aria-haspopup', 'dialog');
+
+for (const trigger of document.querySelectorAll('[data-title], [data-profile], [data-project], .wa')) { 
+  
+  trigger.addEventListener('click', event => {
+    if (trigger.classList.contains('wa')) {
+  event.preventDefault();
+
+  popup.querySelector('.case-content').replaceChildren();
+  popup.classList.remove('case-popup', 'certificate-popup', 'tool-popup');
+
+  popup.querySelector('h2').textContent = 'Connect on WhatsApp';
+  popup.querySelector('.popnote').textContent =
+    'Feel free to contact me directly through WhatsApp.';
+
+  photo.hidden = true;
+  popup.querySelector('.certpreview').hidden = true;
+  popup.querySelector('.toolpreview').hidden = true;
+
+  action.hidden = false;
+  action.href = trigger.href;
+  action.textContent = 'Continue to WhatsApp';
+  action.target = '_blank';
+  action.rel = 'noopener';
+
+  popup.showModal();
+  return;
 }
-for (const trigger of document.querySelectorAll('[data-title], [data-profile], [data-project]')) {  trigger.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
     const profile = trigger.hasAttribute('data-profile');
     const project = trigger.closest('.card');
     const caseContent = popup.querySelector('.case-content');
@@ -81,7 +90,7 @@ for (const trigger of document.querySelectorAll('[data-title], [data-profile], [
     popup.classList.toggle('certificate-popup', Boolean(trigger.dataset.preview));
     popup.querySelector('h2').textContent = profile ? 'Sajeebarath Suntharalingam' : caseTitle || trigger.dataset.title;
     popup.querySelector('.popnote').textContent = profile
-      ? 'Cyber Security undergraduate at SLIIT, exploring application security, network defence and digital forensics.'
+      ? 'Cyber Security undergraduate at SLIIT with a strong interest in application security, network defence, vulnerability assessment and digital forensics. I enjoy building practical security projects and exploring ways to identify, investigate and prevent cyber threats.'
       : slug ? project.querySelector('p').textContent : trigger.dataset.note;
     const preview = popup.querySelector('.certpreview');
     preview.hidden = !trigger.dataset.preview;
@@ -156,3 +165,120 @@ function setMenu(open){mainNav.classList.toggle('is-open',open);menuToggle.setAt
 menuToggle.addEventListener('click',()=>setMenu(!mainNav.classList.contains('is-open')));
 mainNav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mainNav.classList.contains('is-open')){setMenu(false);menuToggle.focus();}});
+
+
+
+/* ===== SMART NAVIGATION SCROLL BEHAVIOUR ===== */
+
+(() => {
+  const header = document.querySelector('header');
+  const nav = document.getElementById('main-nav');
+
+  if (!header || !nav) return;
+
+  let previousY = window.scrollY;
+  let ticking = false;
+
+  function updateNavigation() {
+    const currentY = window.scrollY;
+    const menuOpen = nav.classList.contains('is-open');
+    const difference = currentY - previousY;
+
+    
+if (currentY < 90) {
+  header.classList.remove('nav-hidden');
+  header.classList.add('nav-visible');
+} else if (difference > 7 && currentY > 150) {
+  if (menuOpen) setMenu(false);
+
+  header.classList.add('nav-hidden');
+  header.classList.remove('nav-visible');
+} else if (difference < -7) {
+  header.classList.remove('nav-hidden');
+  header.classList.add('nav-visible');
+}
+
+
+    previousY = currentY;
+    ticking = false;
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateNavigation);
+      ticking = true;
+    }
+  }, { passive: true });
+})();
+
+
+
+/* ===== CYBER LETTER INTERACTION ===== */
+
+(() => {
+  const name = document.querySelector('.hero-name');
+  if (!name) return;
+
+  const words = name.querySelectorAll('.cyber-name-line > span');
+
+  words.forEach(word => {
+    const letters = [...word.textContent];
+    word.textContent = '';
+
+    letters.forEach(letter => {
+      const span = document.createElement('span');
+      span.textContent = letter;
+      span.className = 'cyber-letter';
+      span.style.display = 'inline-block';
+      word.appendChild(span);
+    });
+  });
+
+  name.addEventListener('pointerover', event => {
+    const letter = event.target.closest('.cyber-letter');
+    if (!letter || !name.contains(letter)) return;
+
+    letter.classList.remove('cyber-active');
+    void letter.offsetWidth;
+    letter.classList.add('cyber-active');
+  });
+
+  name.addEventListener('pointerdown', event => {
+    const letter = event.target.closest('.cyber-letter');
+    if (!letter || !name.contains(letter)) return;
+
+    letter.classList.remove('cyber-active');
+    void letter.offsetWidth;
+    letter.classList.add('cyber-active');
+  });
+
+  name.addEventListener('animationend', event => {
+    if (event.target.classList.contains('cyber-letter')) {
+      event.target.classList.remove('cyber-active');
+    }
+  });
+})();
+
+/* =================================
+   CYBER FUSION - INTRO CONTROLLER
+================================= */
+
+(() => {
+  const intro = document.getElementById("cyber-intro");
+
+  if (!intro) return;
+
+  document.documentElement.style.overflow = "hidden";
+
+  const INTRO_DURATION = 1800;
+
+  window.setTimeout(() => {
+    intro.classList.add("intro-exit");
+
+    window.setTimeout(() => {
+      intro.remove();
+      document.documentElement.style.overflow = "";
+    }, 600);
+
+  }, INTRO_DURATION);
+})();

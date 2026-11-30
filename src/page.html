@@ -1,180 +1,1016 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore Sajeebarath Suntharalingam’s student projects in application security, network defence and digital forensics."><title>Sajeebarath Suntharalingam | Cyber Security Portfolio</title><style>/* STYLES */</style></head><body id="top"><canvas id="neural" aria-hidden="true"></canvas><div id="progress" aria-hidden="true"></div><div id="spotlight" aria-hidden="true"></div><header><a class="brand" href="#top" aria-label="Home"><b>SS</b><span>Sajee<span class="brand-slash">.</span><small>CYBER SECURITY</small></span></a><button id="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">☰ Menu</button><nav id="main-nav" aria-label="Main navigation"><a href="#top">Home</a><a href="#projects">Projects</a><a href="#skills">Tools</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><a class="wa" href="https://wa.me/94750475386" target="_blank" rel="noopener"><img class="mark" src="./assets/logo-whatsapp.svg" alt="">WhatsApp</a><button id="theme" type="button" aria-label="Switch to light mode">☀</button></nav></header><main>
-<section class="hero"><div><p class="availability"><i></i> OPEN TO CYBERSECURITY INTERNSHIPS</p><p class="kicker">Cyber Security Undergraduate · SLIIT</p><h1><button class="hero-name" data-profile aria-haspopup="dialog">Sajeebarath<br><em>Suntharalingam</em></button></h1><p class="role-line">&gt; <span id="role">Application Security</span><span class="caret">_</span></p><p class="intro">I fix web application vulnerabilities, test network access controls and design digital forensics challenges. I’m seeking a cyber security internship in Sri Lanka.</p><div class="actions"><a class="primary" href="#projects">Explore projects</a><a class="primary" href="./assets/Sajeebarath_Suntharalingam_CV.pdf" download="Sajeebarath_Suntharalingam_CV.pdf">Download CV</a><a href="https://www.linkedin.com/in/sajeebarath-suntharalingam-103887216"><img class="mark" src="./assets/logo-linkedin.svg" alt="">LinkedIn</a></div></div>
-<div class="portrait-shell"><span class="orbit-label">SECURITY / 01</span><button class="portrait" data-profile aria-label="About Sajeebarath" aria-haspopup="dialog"><img src="./assets/sajeebarath-portrait.jpg" alt="Sajeebarath Suntharalingam at a lectern" width="1536" height="2048"></button></div></section>
-<section id="projects"><h2>Selected projects</h2><div class="grid"><article class="card">
-  <button
-    type="button"
-    class="cover-button"
-    data-project="vaultline"
-    aria-haspopup="dialog"
-    aria-label="Explore Vaultline"
-  >
-    <img
-      class="project-cover"
-      src="./assets/vaultline-dashboard.png"
-      alt="Vaultline My Vault dashboard with the upload form and personal file cards"
-      width="920"
-      height="330"
-    >
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Sajeebarath Suntharalingam’s student projects in application security, network defence and digital forensics.">
+
+<title>Sajeebarath Suntharalingam | Cyber Security Portfolio</title>
+
+<!-- Futuristic Cybersecurity Typography -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<!-- Build system inserts src/style.css here -->
+<style>/* STYLES */</style>
+
+<!-- Existing portfolio layout refinements -->
+<style>
+/* Navigation: clean single-line desktop layout */
+header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:nowrap;
+  gap:1rem;
+}
+
+.brand {
+  flex:0 0 auto;
+  white-space:nowrap;
+}
+
+#menu-toggle {
+  display:none;
+}
+
+#main-nav {
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:nowrap;
+  gap:clamp(.4rem,1vw,.85rem);
+  white-space:nowrap;
+}
+
+#main-nav a {
+  font-size:.86rem;
+}
+
+/* Smaller tools and logos */
+#skills .skill {
+  width:6.35rem;
+  height:5.55rem;
+  gap:.35rem;
+  padding:.35rem;
+  font-size:.82rem;
+}
+
+#skills .toolset .skill span {
+  width:2.15rem;
+  height:2.15rem;
+  border-radius:.7rem;
+}
+
+#skills .skill span .mark {
+  width:1.45rem;
+  height:1.45rem;
+}
+
+/* Compact footer */
+.signature {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  flex-wrap:nowrap;
+}
+
+.copyright {
+  color:var(--muted);
+  font-size:.82rem;
+}
+
+.footlinks {
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:nowrap;
+  gap:.65rem;
+}
+
+.footlinks a {
+  display:grid;
+  place-items:center;
+  width:2.55rem;
+  height:2.55rem;
+  padding:0;
+  border:1px solid var(--line);
+  border-radius:50%;
+  text-decoration:none;
+  transition:transform .2s,background .2s,border-color .2s;
+}
+
+.footlinks a:hover {
+  transform:translateY(-3px);
+  border-color:var(--accent);
+  background:var(--panel);
+}
+
+.footlinks .mark {
+  width:1.25rem;
+  height:1.25rem;
+  padding:0;
+  background:transparent;
+  border-radius:0;
+}
+
+.footlinks svg {
+  width:1.25rem;
+  height:1.25rem;
+}
+
+/* Mobile navigation */
+@media(max-width:760px) {
+  header {
+    flex-wrap:wrap;
+    align-items:center;
+  }
+
+  #menu-toggle {
+    display:inline-flex;
+    margin-left:auto;
+  }
+
+  #main-nav {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:stretch;
+    justify-content:center;
+    gap:.4rem;
+    padding:.8rem 0 .3rem;
+  }
+
+  #main-nav.is-open {
+    display:flex;
+  }
+
+  #main-nav a {
+    width:100%;
+    text-align:center;
+    padding:.55rem;
+  }
+
+  #main-nav #theme {
+    align-self:center;
+  }
+
+  .signature {
+    flex-wrap:wrap;
+    justify-content:space-between;
+  }
+
+  .footlinks {
+    justify-content:flex-end;
+  }
+}
+
+@media(max-width:420px) {
+  .signature {
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .footlinks {
+    justify-content:center;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .footlinks a {
+    transition:none;
+  }
+}
+</style>
+</head>
+
+
+<body id="top">
+
+<div id="cyber-intro" aria-label="Cyber Fusion initializing">
+  <div class="intro-content">
+    <div class="intro-orb">SS</div>
+    <p class="intro-status">SYSTEM INITIALIZING...</p>
+    <h1>SAJEEBARATH</h1>
+    <p class="intro-subtitle">CYBER SECURITY PORTFOLIO</p>
+    <div class="intro-loader">
+      <span></span>
+    </div>
+    <p class="intro-percent">ACCESSING DIGITAL IDENTITY</p>
+  </div>
+</div>
+
+
+<canvas id="neural" aria-hidden="true"></canvas>
+<div id="progress" aria-hidden="true"></div>
+<div id="spotlight" aria-hidden="true"></div>
+
+<header>
+  <a class="brand" href="#top" aria-label="Home">
+    <b>SS</b>
+    <span class="brand-text">
+  Sajee
+  <span class="brand-divider"></span>
+  <small>CYBER SECURITY</small>
+</span>
+  </a>
+
+  <button id="menu-toggle" type="button"
+    aria-controls="main-nav" aria-expanded="false">
+    ☰ Menu
   </button>
 
-  <span class="tag">Application security</span>
-  <h3>Vaultline — Secure File-Sharing Portal</h3>
+  <nav id="main-nav" aria-label="Main navigation">
+    <a href="#top">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Tools</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+    <a class="wa" href="https://wa.me/94750475386"
+   target="_blank" rel="noopener">
+      <img class="mark" src="./assets/logo-whatsapp.svg" alt="">WhatsApp
+    </a>
+    <button id="theme" type="button" aria-label="Switch to light mode">☀</button>
+  </nav>
+</header>
 
-  <p>
-    I built a file-sharing portal where owners can give a recipient
-    time-limited access to a file and revoke it. The backend checks
-    permission on every download.
+<main>
+
+<section class="hero">
+  <div>
+    <p class="availability"><i></i> OPEN TO CYBERSECURITY INTERNSHIPS</p>
+    <p class="kicker">Cyber Security Undergraduate · SLIIT</p>
+
+    
+<h1>
+  <button class="hero-name" data-profile
+    aria-haspopup="dialog"
+    aria-label="Sajeebarath Suntharalingam">
+
+    <span class="cyber-name-line" aria-hidden="true">
+      <span class="name-letter">S</span><span class="name-letter">a</span><span class="name-letter">j</span><span class="name-letter">e</span><span class="name-letter">e</span><span class="name-letter">b</span><span class="name-letter">a</span><span class="name-letter">r</span><span class="name-letter">a</span><span class="name-letter">t</span><span class="name-letter">h</span>
+    </span>
+
+    <br>
+
+    <em class="cyber-name-line" aria-hidden="true">
+      <span class="name-letter">S</span><span class="name-letter">u</span><span class="name-letter">n</span><span class="name-letter">t</span><span class="name-letter">h</span><span class="name-letter">a</span><span class="name-letter">r</span><span class="name-letter">a</span><span class="name-letter">l</span><span class="name-letter">i</span><span class="name-letter">n</span><span class="name-letter">g</span><span class="name-letter">a</span><span class="name-letter">m</span>
+    </em>
+
+  </button>
+</h1>
+
+
+    <p class="role-line">
+      &gt; <span id="role">Application Security</span><span class="caret">_</span>
+    </p>
+
+    <p class="intro">
+      I fix web application vulnerabilities, test network access controls
+      and design digital forensics challenges.
+      I’m seeking a cyber security internship in Sri Lanka.
+    </p>
+
+    <div class="actions">
+      <a class="primary" href="#projects">Explore projects</a>
+      <a class="primary" href="./assets/Sajeebarath_Suntharalingam_CV.pdf"
+        download="Sajeebarath_Suntharalingam_CV.pdf">Download CV</a>
+      <a href="https://www.linkedin.com/in/sajeebarath-suntharalingam-103887216">
+        <img class="mark" src="./assets/logo-linkedin.svg" alt="">LinkedIn
+      </a>
+    </div>
+  </div>
+
+  <div class="portrait-shell">
+    <span class="orbit-label">SECURITY / 01</span>
+    <button class="portrait" data-profile aria-label="About Sajeebarath"
+      aria-haspopup="dialog">
+      <img src="./assets/sajeebarath-portrait.jpg"
+        alt="Sajeebarath Suntharalingam at a lectern"
+        width="1536" height="2048">
+    </button>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Selected projects</h2>
+
+  <div class="grid">
+
+    <article class="card">
+      <button type="button" class="cover-button" data-project="vaultline"
+        aria-haspopup="dialog" aria-label="Explore Vaultline">
+        <img class="project-cover" src="./assets/vaultline-cover.svg"
+          alt="Vaultline My Vault dashboard" width="920" height="330">
+      </button>
+
+      <span class="tag">Application security</span>
+      <h3>Vaultline — Secure File-Sharing Portal</h3>
+      <p>
+        I built a file-sharing portal where owners can give a recipient
+        time-limited access to a file and revoke it. The backend checks
+        permission on every download.
+      </p>
+
+      <button type="button" class="case-open" data-project="vaultline"
+        aria-haspopup="dialog">Access controls and testing</button>
+
+      <template id="case-vaultline">
+        <p><strong>How sharing works</strong></p>
+        <p>
+          An owner uploads a PDF or PNG, chooses a registered recipient,
+          and sets an expiry. Once the share expires or the owner revokes
+          access, the recipient's next download is blocked, even if they
+          reuse the original link.
+        </p>
+        <p><strong>How I tested it</strong></p>
+        <p>
+          I wrote six automated tests covering the file owner, an active
+          recipient, an unrelated user, an expired share, a revoked share,
+          and a signed-out visitor. The tests check the returned file bytes
+          and which account appears in the download audit history.
+        </p>
+        <p><strong>Tools</strong></p>
+        <p>
+          Java · Spring Boot · Spring Security · React · TypeScript ·
+          PostgreSQL · Flyway · Docker Compose · JUnit
+        </p>
+      </template>
+
+      <a class="repo" href="https://github.com/Sajeebarath/vaultline">
+        View Vaultline on GitHub
+      </a>
+    </article>
+
+    <article class="card">
+      <button type="button" class="cover-button" data-project="mini-soc"
+        aria-haspopup="dialog" aria-label="Explore Mini SOC Login Monitor">
+        <img class="project-cover" src="./assets/mini-soc-cover.svg"
+          alt="Mini SOC Login Monitor dashboard" width="920" height="330">
+      </button>
+
+      <span class="tag">Security monitoring</span>
+      <h3>Mini SOC Login Monitor</h3>
+      <p>
+        I built a dashboard that turns login events into alerts. An analyst
+        can open an alert, review the events that triggered it, and save
+        an investigation decision with supporting notes.
+      </p>
+
+      <button type="button" class="case-open" data-project="mini-soc"
+        aria-haspopup="dialog">Detection and investigation</button>
+
+      <template id="case-mini-soc">
+        <p><strong>Investigating an alert</strong></p>
+        <p>
+          I imported login events from CSV and used the alert timeline to
+          trace each alert back to its source events. Investigation notes
+          and decisions are saved separately for each alert and remain
+          available after a refresh.
+        </p>
+        <p><strong>Evaluating the detection rule</strong></p>
+        <p>
+          I ran different detection thresholds against the same sample
+          data and compared the results to see which login patterns
+          triggered an alert under each setting.
+        </p>
+        <p><strong>Tools and techniques</strong></p>
+        <p>Python · React · CSV log analysis · Detection rule evaluation</p>
+      </template>
+
+      <a class="repo" href="https://github.com/Sajeebarath/mini-soc-login-monitor">
+        View Mini SOC Login Monitor on GitHub
+      </a>
+    </article>
+
+    <article class="card">
+      <button class="cover-button" data-project="nodegoat"
+        aria-haspopup="dialog" aria-label="Explore OWASP NodeGoat">
+        <img class="project-cover" src="./assets/nodegoat-cover.svg"
+          alt="NODEGOAT conceptual project illustration" width="920" height="330">
+      </button>
+      <span class="tag">Application security</span>
+      <h3>OWASP NodeGoat</h3>
+      <p>
+        I fixed four issues in a training application, including session
+        fixation and plaintext password storage.
+      </p>
+      <button type="button" class="case-open" data-project="nodegoat"
+        aria-haspopup="dialog">Fixes and verification</button>
+
+      <template id="case-nodegoat">
+        <figure>
+          <img src="./assets/nodegoat-session-fix.png"
+            alt="NodeGoat login code that regenerates the user session"
+            style="display:block;width:100%;height:auto;">
+          <figcaption>
+            I updated the login flow to issue a fresh session ID after
+            authentication, addressing session fixation.
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/nodegoat-bcrypt-fix.png"
+            alt="Account creation code generating a salted bcrypt hash"
+            style="display:block;width:100%;height:auto;">
+          <figcaption>
+            Password storage fix — I updated account creation to store
+            a salted bcrypt hash for each new password.
+          </figcaption>
+        </figure>
+        <p>
+          I also addressed NoSQL injection and log injection. I retested
+          login and logging behaviour and added a GitHub Actions workflow
+          to compare Semgrep findings before and after the fixes.
+        </p>
+      </template>
+
+      <a class="repo" href="https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat">
+        NodeGoat repository
+      </a>
+    </article>
+
+    <article class="card">
+      <button class="cover-button" data-project="banking"
+        aria-haspopup="dialog" aria-label="Explore Banking Network Security">
+        <img class="project-cover" src="./assets/banking-cover.svg"
+          alt="Network defence conceptual project illustration"
+          width="920" height="330">
+      </button>
+      <span class="tag">Network defence</span>
+      <h3>Banking Network Security</h3>
+      <p>
+        I configured extended access control lists in Cisco Packet Tracer
+        to block guest and branch traffic from reaching a simulated
+        payment partner.
+      </p>
+      <button type="button" class="case-open" data-project="banking"
+        aria-haspopup="dialog">Controls and testing</button>
+
+      <template id="case-banking">
+        <figure>
+          <svg viewBox="0 0 320 190" role="img"
+            aria-label="Access rule diagram showing restricted traffic">
+            <g stroke="var(--line)" fill="none" stroke-width="2">
+              <path d="M66 40H110V87H146 M66 136H110V87 M166 87H242"
+                stroke-dasharray="4 4"/>
+            </g>
+            <g fill="var(--accent)">
+              <circle cx="56" cy="40" r="9"/>
+              <circle cx="56" cy="136" r="9"/>
+              <rect x="146" y="75" width="23" height="23" rx="4"/>
+            </g>
+            <path d="m234 80 14 14m0-14-14 14"
+              stroke="#ed956c" stroke-width="4"/>
+            <g fill="var(--ink)" font-size="14" font-family="monospace"
+              text-anchor="middle">
+              <text x="56" y="68">Guest</text>
+              <text x="56" y="166">Branch</text>
+              <text x="157" y="121">ACL</text>
+              <text x="251" y="121">Partner</text>
+            </g>
+          </svg>
+          <figcaption>Access rule from my simulated banking network</figcaption>
+        </figure>
+
+        <figure>
+          <img src="./assets/banking-before.png"
+            alt="Guest PC ping test showing four replies"
+            style="display:block;width:100%;height:auto;">
+          <figcaption>
+            Before the access control change, the guest PC received all
+            four ping replies from the payment-partner host.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="./assets/banking-after.png"
+            alt="Guest PC ping test showing four timeouts"
+            style="display:block;width:100%;height:auto;">
+          <figcaption>
+            After the change, all four ping requests from the guest PC timed out.
+          </figcaption>
+        </figure>
+
+        <p>
+          I tested both restricted traffic paths. On the core banking VLAN,
+          I enabled Dynamic ARP Inspection and checked that legitimate
+          traffic still passed.
+        </p>
+      </template>
+    </article>
+
+    <article class="card">
+      <button class="cover-button" data-project="cipher"
+        aria-haspopup="dialog" aria-label="Explore CipherNest CTF">
+        <img class="project-cover" src="./assets/cipher-cover.svg"
+          alt="CipherNest conceptual project illustration" width="920" height="330">
+      </button>
+      <span class="tag">Digital forensics</span>
+      <h3>CipherNest CTF</h3>
+      <p>
+        I built the forensics and networking stages of our six-stage
+        team challenge.
+      </p>
+      <button type="button" class="case-open" data-project="cipher"
+        aria-haspopup="dialog">My two challenges</button>
+
+      <template id="case-cipher">
+        <p>
+          <strong>Stage 4 — Buried Logs</strong><br>
+          I designed a digital forensics challenge where participants
+          examine a disk image and recover deleted evidence to identify
+          the next host in the investigation.
+        </p>
+        <p>
+          <strong>Stage 5 — Whispers on the Wire</strong><br>
+          I designed a network analysis challenge where participants
+          inspect a recorded FTP session in Wireshark and identify
+          credentials that were transmitted in cleartext.
+        </p>
+      </template>
+
+      <a class="repo" href="https://github.com/prabhawathi-b/CipherNest_CTFbox">
+        CipherNest repository
+      </a>
+    </article>
+
+    <article class="card">
+      <button class="cover-button" data-project="mushroom"
+        aria-haspopup="dialog" aria-label="Explore Mushroom Data Analysis">
+        <img class="project-cover" src="./assets/mushroom-cover.svg"
+          alt="Data analysis conceptual project illustration"
+          width="920" height="330">
+      </button>
+      <span class="tag">Machine learning</span>
+      <h3>Mushroom Data Analysis</h3>
+      <p>
+        I explored how many dimensions our team needed to represent
+        the UCI mushroom dataset.
+      </p>
+      <button type="button" class="case-open" data-project="mushroom"
+        aria-haspopup="dialog">My PCA contribution</button>
+
+      <template id="case-mushroom">
+        <p>
+          I applied principal component analysis to the preprocessed data,
+          examined explained variance and visualised samples using the
+          first two components.
+        </p>
+      </template>
+
+      <a class="repo" href="https://github.com/IT24103888/2025-Y2-S1-MLB-B1G1-09">
+        Machine learning repository
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Tools &amp; knowledge</h2>
+  <p class="toolhint">
+    Explore my technical toolkit. Hover to interact, or select a tool
+    to see how I use it.
   </p>
 
-  <button
-    type="button"
-    class="case-open"
-    data-project="vaultline"
-    aria-haspopup="dialog"
-  >
-    Access controls and testing
-  </button>
+  <div class="skill-dashboard">
 
-  <template id="case-vaultline">
-    <p><strong>How sharing works</strong></p>
-    <p>
-      An owner uploads a PDF or PNG, chooses a registered recipient,
-      and sets an expiry. Once the share expires or the owner revokes
-      access, the recipient's next download is blocked, even if they
-      reuse the original link.
-    </p>
+    <div class="skill-group security">
+      <div class="skill-heading">
+        <span>01 / DEFEND</span>
+        <h3>Security &amp; networking</h3>
+      </div>
+      <ul class="toolset">
+        <li><button class="skill" type="button" data-title="Wireshark"
+          data-note="Inspect packets and follow conversations in recorded network traffic."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-wireshark.svg" alt=""></span>Wireshark</button></li>
 
-    <p><strong>How I tested it</strong></p>
-    <p>
-      I wrote six automated tests covering the file owner, an active
-      recipient, an unrelated user, an expired share, a revoked share,
-      and a signed-out visitor. The tests check the returned file bytes
-      and which account appears in the download audit history.
-    </p>
+        <li><button class="skill" type="button" data-title="Cisco Packet Tracer"
+          data-note="Model VLANs and test extended access control lists in a simulated network."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-packet.png" alt=""></span>Cisco Packet Tracer</button></li>
 
-    <p><strong>Tools</strong></p>
-    <p>
-      Java · Spring Boot · Spring Security · React · TypeScript ·
-      PostgreSQL · Flyway · Docker Compose · JUnit
-    </p>
-  </template>
+        <li><button class="skill" type="button" data-title="Nmap"
+          data-note="Identify hosts and services during network inventory."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-nmap.png" alt=""></span>Nmap</button></li>
 
-  <a class="repo" href="https://github.com/Sajeebarath/vaultline">
-    View Vaultline on GitHub
-  </a>
-</article>
+        <li><button class="skill" type="button" data-title="Semgrep"
+          data-note="Compare static analysis findings during application remediation."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-semgrep.png" alt=""></span>Semgrep</button></li>
+      </ul>
+    </div>
 
-<article class="card">
-  <button
-    type="button"
-    class="cover-button"
-    data-project="mini-soc"
-    aria-haspopup="dialog"
-    aria-label="Explore Mini SOC Login Monitor"
-  >
-    <img
-      class="project-cover"
-      src="./assets/mini-soc-dashboard.png"
-      alt="Mini SOC Login Monitor dashboard showing login alerts for investigation"
-      width="920"
-      height="330"
-    >
-  </button>
+    <div class="skill-group languages">
+      <div class="skill-heading">
+        <span>02 / DEVELOP</span>
+        <h3>Languages &amp; data</h3>
+      </div>
+      <ul class="toolset">
+        <li><button class="skill" type="button" data-title="Java"
+          data-note="Build applications using classes, interfaces and the Java ecosystem."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-java.svg" alt=""></span>Java</button></li>
 
-  <span class="tag">Security monitoring</span>
-  <h3>Mini SOC Login Monitor</h3>
+        <li><button class="skill" type="button" data-title="Python"
+          data-note="Work with datasets and prepare features for analysis."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-python.svg" alt=""></span>Python</button></li>
+
+        <li><button class="skill" type="button" data-title="C"
+          data-note="Work with memory, pointers and procedural programming."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-c.svg" alt=""></span>C</button></li>
+
+        <li><button class="skill" type="button" data-title="C++"
+          data-note="Use object-oriented and generic programming techniques."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-cplusplus.svg" alt=""></span>C++</button></li>
+
+        <li><button class="skill" type="button" data-title="R"
+          data-note="Explore datasets and statistical relationships."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-r.svg" alt=""></span>R</button></li>
+
+        <li><button class="skill" type="button" data-title="MySQL"
+          data-note="Model relational data and query it with SQL."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-mysql.svg" alt=""></span>MySQL</button></li>
+
+        <li><button class="skill" type="button" data-title="MongoDB"
+          data-note="Work with document-based data, including NodeGoat user records."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-mongodb.svg" alt=""></span>MongoDB</button></li>
+      </ul>
+    </div>
+
+    <div class="skill-group engineering">
+      <div class="skill-heading">
+        <span>03 / DEPLOY</span>
+        <h3>Engineering tools</h3>
+      </div>
+      <ul class="toolset">
+        <li><button class="skill" type="button" data-title="React"
+          data-note="Build interfaces with reusable components."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-react.svg" alt=""></span>React</button></li>
+
+        <li><button class="skill" type="button" data-title="Spring Boot"
+          data-note="Develop Java web applications and APIs."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-springboot.svg" alt=""></span>Spring Boot</button></li>
+
+        <li><button class="skill" type="button" data-title="Maven"
+          data-note="Manage Java dependencies and builds."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-maven.svg" alt=""></span>Maven</button></li>
+
+        <li><button class="skill" type="button" data-title="Git"
+          data-note="Track changes and compare versions of project code."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-git.svg" alt=""></span>Git</button></li>
+
+        <li><button class="skill" type="button" data-title="GitHub"
+          data-note="Collaborate on academic repositories and publish portfolio projects."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-github.svg" alt=""></span>GitHub</button></li>
+
+        <li><button class="skill" type="button" data-title="Docker"
+          data-note="Package consistent environments for the CipherNest challenges."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-docker.svg" alt=""></span>Docker</button></li>
+
+        <li><button class="skill" type="button" data-title="GitHub Actions"
+          data-note="Run automated checks and compare Semgrep results across revisions."
+          aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-githubactions.svg" alt=""></span>GitHub Actions</button></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <p class="knowledge">
+    <strong>Applied knowledge</strong> · VLANs, access control lists,
+    Dynamic ARP Inspection, FTP traffic analysis, deleted file recovery,
+    session management, bcrypt and PCA.
+  </p>
+</section>
+
+<section id="education" class="education-section">
+  <h2>Education</h2>
+
+  <article class="education-feature">
+    <div class="education-topline">
+      <span class="education-label">ACADEMIC PROFILE</span>
+      <span class="education-index">01 / EDUCATION</span>
+    </div>
+
+    <div class="education-main">
+      <div class="education-emblem" aria-hidden="true">S</div>
+
+      <div class="education-copy">
+        <p class="education-kicker">UNDERGRADUATE STUDIES</p>
+        <h3>Sri Lanka Institute of Information Technology</h3>
+        <p class="education-degree">Cyber Security undergraduate</p>
+      </div>
+
+      <div class="education-year">
+        <span>EXPECTED</span>
+        <strong>2028</strong>
+        <span>GRADUATION</span>
+      </div>
+    </div>
+
+    <div class="education-bottom">
+      <span class="education-status"><i></i> CURRENTLY STUDYING</span>
+      <span class="education-location">MALABE · SRI LANKA</span>
+    </div>
+  </article>
+
+  <div class="education-secondary">
+    <div class="education-secondary-icon">＋</div>
+    <div>
+      <h3>Diplomas &amp; courses</h3>
+      <p>Diplomas in English and Information Technology · IDM Eastern Campus, Batticaloa</p>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <div class="certgrid">
+
+    <article class="cert">
+      <a aria-haspopup="dialog" data-title="Introduction to Cybersecurity"
+        data-note="Cisco Networking Academy"
+        data-preview="./assets/certificate-cybersecurity.jpg"
+        href="./assets/certificate-cybersecurity.pdf"
+        target="_blank" rel="noopener"
+        aria-label="View Introduction to Cybersecurity certificate">
+        <img src="./assets/certificate-cybersecurity.jpg"
+          alt="Introduction to Cybersecurity certificate preview" loading="lazy">
+      </a>
+      <div>
+        <p class="kicker">Cisco Networking Academy</p>
+        <h3>Introduction to Cybersecurity</h3>
+        <p>27 November 2026</p>
+        <a class="repo" href="./assets/certificate-cybersecurity.pdf"
+          target="_blank" rel="noopener">View certificate PDF</a>
+      </div>
+    </article>
+
+    <article class="cert">
+      <a aria-haspopup="dialog" data-title="Basics of Python"
+        data-note="UniAthena · Cambridge International Qualifications, UK"
+        data-preview="./assets/certificate-python.jpg"
+        href="./assets/certificate-python.pdf"
+        target="_blank" rel="noopener"
+        aria-label="View Basics of Python certificate">
+        <img src="./assets/certificate-python.jpg"
+          alt="Basics of Python certificate preview" loading="lazy">
+      </a>
+      <div>
+        <p class="kicker">UniAthena · Cambridge International Qualifications, UK</p>
+        <h3>Basics of Python</h3>
+        <p>27 November 2026</p>
+        <a class="repo" href="./assets/certificate-python.pdf"
+          target="_blank" rel="noopener">View certificate PDF</a>
+      </div>
+    </article>
+
+    <article class="cert">
+      <a aria-haspopup="dialog" data-title="Basics in Machine Learning"
+        data-note="UniAthena · Cambridge International Qualifications, UK"
+        data-preview="./assets/certificate-ml.jpg"
+        href="./assets/certificate-ml.pdf"
+        target="_blank" rel="noopener"
+        aria-label="View Basics in Machine Learning certificate">
+        <img src="./assets/certificate-ml.jpg"
+          alt="Basics in Machine Learning certificate preview" loading="lazy">
+      </a>
+      <div>
+        <p class="kicker">UniAthena · Cambridge International Qualifications, UK</p>
+        <h3>Basics in Machine Learning</h3>
+        <p>27 November 2026</p>
+        <a class="repo" href="./assets/certificate-ml.pdf"
+          target="_blank" rel="noopener">View certificate PDF</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="terminal">
+  <h2>Interactive terminal</h2>
+  <p class="section-note">Explore my portfolio using commands.</p>
+  <div class="terminal">
+    <div class="terminal-bar"><span>● ● ●</span> guest@cyber-fusion</div>
+    <pre id="terminal-output" aria-live="polite">Welcome.
+Type help to get started.</pre>
+    <form id="terminal-form">
+      <label for="terminal-input">guest:~$</label>
+      <input id="terminal-input" autocomplete="off" placeholder="help">
+      <button>Run</button>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Get in touch</h2>
+  <div class="contactlayout">
+
+    <div class="direct">
+      <h3>Direct enquiries</h3>
+      <p>For internship opportunities and project collaborations.</p>
+
+      <a href="mailto:sajeebarathsuntharalingam@gmail.com">
+        <img class="mark" src="./assets/logo-gmail.svg" alt="">
+        sajeebarathsuntharalingam@gmail.com
+      </a>
+
+      <a href="https://wa.me/94750475386" target="_blank" rel="noopener">
+        <img class="mark" src="./assets/logo-whatsapp.svg" alt="">
+        WhatsApp · +94 75 047 5386
+      </a>
+
+      <p>Dehiwala, Sri Lanka</p>
+
+      <h3>Scan to connect</h3>
+      <div class="qrgrid">
+        <a href="https://sajeebarath.github.io/portfolio/">
+          <img src="./assets/qr-portfolio.png" width="128" height="128"
+            alt="Scan to open my Portfolio">
+          <span>Portfolio</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/sajeebarath-suntharalingam-103887216">
+          <img src="./assets/qr-linkedin.png" width="128" height="128"
+            alt="Scan to open my LinkedIn">
+          <span>LinkedIn</span>
+        </a>
+
+        <a href="https://github.com/Sajeebarath">
+          <img src="./assets/qr-github.png" width="128" height="128"
+            alt="Scan to open my GitHub">
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="message-invite">
+      <h3>Send a message</h3>
+      <p>
+        Have an internship or project in mind? Write to me by email or WhatsApp.
+      </p>
+      <button class="primary" type="button" id="compose"
+        aria-haspopup="dialog">Write a message</button>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<button id="assistant-toggle" aria-controls="assistant-panel"
+  aria-expanded="false">✦ Ask about me</button>
+
+<aside id="assistant-panel" hidden aria-label="Portfolio assistant">
+  <div class="assistant-head">
+    <strong>Portfolio guide</strong>
+    <button id="assistant-close" aria-label="Close assistant">×</button>
+  </div>
 
   <p>
-    I built a dashboard that turns login events into alerts. An analyst
-    can open an alert, review the events that triggered it, and save
-    an investigation decision with supporting notes.
+    Choose a question or enter a keyword.
+    This is a local, rule-based guide, not a live AI model.
   </p>
 
-  <button
-    type="button"
-    class="case-open"
-    data-project="mini-soc"
-    aria-haspopup="dialog"
-  >
-    Detection and investigation
-  </button>
+  <div id="assistant-answer" aria-live="polite">
+    How can I help you explore my work?
+  </div>
 
-  <template id="case-mini-soc">
-    <p><strong>Investigating an alert</strong></p>
-    <p>
-      I imported login events from CSV and used the alert timeline to
-      trace each alert back to its source events. Investigation notes
-      and decisions are saved separately for each alert and remain
-      available after a refresh.
-    </p>
+  <div class="assistant-options">
+    <button data-question="projects">Projects</button>
+    <button data-question="skills">Skills</button>
+    <button data-question="internship">Internship</button>
+    <button data-question="education">Education</button>
+  </div>
 
-    <p><strong>Evaluating the detection rule</strong></p>
-    <p>
-      I ran different detection thresholds against the same sample
-      data and compared the results to see which login patterns
-      triggered an alert under each setting.
-    </p>
+  <form id="assistant-form">
+    <input id="assistant-input" aria-label="Your question"
+      placeholder="Ask about Vaultline…">
+    <button>Send</button>
+  </form>
+</aside>
 
-    <p><strong>Tools and techniques</strong></p>
-    <p>Python · React · CSV log analysis · Detection rule evaluation</p>
-  </template>
+<!-- Updated minimal footer -->
+<footer class="signature">
 
-  <a class="repo" href="https://github.com/Sajeebarath/mini-soc-login-monitor">
-    View Mini SOC Login Monitor on GitHub
-  </a>
-</article>
-<article class="card"><button class="cover-button" data-project="nodegoat" aria-haspopup="dialog" aria-label="Explore OWASP NodeGoat"><img class="project-cover" src="./assets/cover-nodegoat.svg" alt="NODEGOAT conceptual project illustration" width="920" height="330"></button><span class="tag">Application security</span><h3>OWASP NodeGoat</h3><p>I fixed four issues in a training application, including session fixation and plaintext password storage.</p><button type="button" class="case-open" data-project="nodegoat" aria-haspopup="dialog">Fixes and verification</button><template id="case-nodegoat">
-  <figure>
-  <img
-    src="./assets/nodegoat-session-fix.png"
-    alt="NodeGoat login code that regenerates the user session"
-    style="display: block; width: 100%; height: auto;"
-  >
-  <figcaption>
-    I updated the login flow to issue a fresh session ID after
-    authentication, addressing session fixation.
-  </figcaption>
-</figure><figure>
-  <img src="./assets/nodegoat-bcrypt-fix.png"
-       alt="Account creation code generating a salt and hashing the password with bcrypt"
-       style="display:block; width:100%; height:auto;">
-  <figcaption>
-    Password storage fix — I updated account creation to store a salted
-    bcrypt hash for each new password.
-  </figcaption>
-</figure> <p>I also addressed NoSQL injection and log injection. I retested login and logging behaviour and added a GitHub Actions workflow to compare Semgrep findings before and after the fixes.</p></template><a class="repo" href="https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat">NodeGoat repository</a></article>
-<article class="card"><button class="cover-button" data-project="banking" aria-haspopup="dialog" aria-label="Explore Banking Network Security"><img class="project-cover" src="./assets/cover-banking.svg" alt="NETWORK DEFENCE conceptual project illustration" width="920" height="330"></button><span class="tag">Network defence</span><h3>Banking Network Security</h3><p>I configured extended access control lists in Cisco Packet Tracer to block guest and branch traffic from reaching a simulated payment partner.</p><button type="button" class="case-open" data-project="banking" aria-haspopup="dialog">Controls and testing</button><template id="case-banking"><figure><svg viewBox="0 0 320 190" role="img" aria-label="Access rule diagram showing guest and branch traffic blocked from the payment partner"><g stroke="var(--line)" fill="none" stroke-width="2"><path d="M66 40H110V87H146 M66 136H110V87 M166 87H242" stroke-dasharray="4 4"/></g><g fill="var(--accent)"><circle cx="56" cy="40" r="9"/><circle cx="56" cy="136" r="9"/><rect x="146" y="75" width="23" height="23" rx="4"/></g><path d="m234 80 14 14m0-14-14 14" stroke="#ed956c" stroke-width="4"/><g fill="var(--ink)" font-size="14" font-family="monospace" text-anchor="middle"><text x="56" y="68">Guest</text><text x="56" y="166">Branch</text><text x="157" y="121">ACL</text><text x="251" y="121">Partner</text></g></svg><figcaption>Access rule from my simulated banking network</figcaption></figure><figure>
-  <img src="./assets/banking-before.png"
-       alt="Guest PC ping test showing four replies"
-       style="display:block; width:100%; height:auto;">
-  <figcaption>Before the access control change, the guest PC received all four ping replies from the payment-partner host.</figcaption>
-</figure>
+  <small class="copyright">
+    © 2026 Sajeebarath. All rights reserved.
+  </small>
 
-<figure>
-  <img src="./assets/banking-after.png"
-       alt="Guest PC ping test showing four timeouts"
-       style="display:block; width:100%; height:auto;">
-  <figcaption>After the change, all four ping requests from the guest PC timed out.</figcaption>
-</figure><p>I tested both restricted traffic paths. On the core banking VLAN, I enabled Dynamic ARP Inspection and checked that legitimate traffic still passed.</p></template></article>
-<article class="card"><button class="cover-button" data-project="cipher" aria-haspopup="dialog" aria-label="Explore CipherNest CTF"><img class="project-cover" src="./assets/cover-cipher.svg" alt="CIPHERNEST conceptual project illustration" width="920" height="330"></button><span class="tag">Digital forensics</span><h3>CipherNest CTF</h3><p>I built the forensics and networking stages of our six-stage team challenge.</p><button type="button" class="case-open" data-project="cipher" aria-haspopup="dialog">My two challenges</button><template id="case-cipher"><p>
-  <strong>Stage 4 — Buried Logs</strong><br>
-  I designed a digital forensics challenge where participants examine
-  a disk image and recover deleted evidence to identify the next host
-  in the investigation.
-</p>
+  <div class="footlinks">
 
-<p>
-  <strong>Stage 5 — Whispers on the Wire</strong><br>
-  I designed a network analysis challenge where participants inspect
-  a recorded FTP session in Wireshark and identify credentials that
-  were transmitted in cleartext.
-</p></template><a class="repo" href="https://github.com/prabhawathi-b/CipherNest_CTFbox">CipherNest repository</a></article>
-<article class="card"><button class="cover-button" data-project="mushroom" aria-haspopup="dialog" aria-label="Explore Mushroom Data Analysis"><img class="project-cover" src="./assets/cover-mushroom.svg" alt="DATA ANALYSIS conceptual project illustration" width="920" height="330"></button><span class="tag">Machine learning</span><h3>Mushroom Data Analysis</h3><p>I explored how many dimensions our team needed to represent the UCI mushroom dataset.</p><button type="button" class="case-open" data-project="mushroom" aria-haspopup="dialog">My PCA contribution</button><template id="case-mushroom"><p>I applied principal component analysis to the preprocessed data, examined explained variance and visualised samples using the first two components.</p></template><a class="repo" href="https://github.com/IT24103888/2025-Y2-S1-MLB-B1G1-09">Machine learning repository</a></article></div></section>
-<section id="skills"><h2>Tools &amp; knowledge</h2><p class="toolhint">Explore my technical toolkit. Hover to interact, or select a tool to see how I use it.</p><div class="skill-dashboard"><div class="skill-group security"><div class="skill-heading"><span>01 / DEFEND</span><h3>Security &amp; networking</h3></div><ul class="toolset"><li><button class="skill" type="button" data-title="Wireshark" data-note="Inspect packets and follow conversations in recorded network traffic." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-wireshark.svg" alt=""></span>Wireshark</button></li><li><button class="skill" type="button" data-title="Cisco Packet Tracer" data-note="Model VLANs and test extended access control lists in a simulated network." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-packet.png" alt=""></span>Cisco Packet Tracer</button></li><li><button class="skill" type="button" data-title="Nmap" data-note="Identify hosts and services during network inventory." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-nmap.png" alt=""></span>Nmap</button></li><li><button class="skill" type="button" data-title="Semgrep" data-note="Compare static analysis findings during application remediation." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-semgrep.png" alt=""></span>Semgrep</button></li></ul></div><div class="skill-group languages"><div class="skill-heading"><span>02 / DEVELOP</span><h3>Languages &amp; data</h3></div><ul class="toolset"><li><button class="skill" type="button" data-title="Java" data-note="Build applications using classes, interfaces and the Java ecosystem." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-java.svg" alt=""></span>Java</button></li><li><button class="skill" type="button" data-title="Python" data-note="Work with datasets and prepare features for analysis." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-python.svg" alt=""></span>Python</button></li><li><button class="skill" type="button" data-title="C" data-note="Work with memory, pointers and procedural programming." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-c.svg" alt=""></span>C</button></li><li><button class="skill" type="button" data-title="C++" data-note="Use object-oriented and generic programming techniques." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-cplusplus.svg" alt=""></span>C++</button></li><li><button class="skill" type="button" data-title="R" data-note="Explore datasets and statistical relationships." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-r.svg" alt=""></span>R</button></li><li><button class="skill" type="button" data-title="MySQL" data-note="Model relational data and query it with SQL." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-mysql.svg" alt=""></span>MySQL</button></li><li><button class="skill" type="button" data-title="MongoDB" data-note="Work with document-based data, including NodeGoat user records." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-mongodb.svg" alt=""></span>MongoDB</button></li></ul></div><div class="skill-group engineering"><div class="skill-heading"><span>03 / DEPLOY</span><h3>Engineering tools</h3></div><ul class="toolset"><li><button class="skill" type="button" data-title="React" data-note="Build interfaces with reusable components." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-react.svg" alt=""></span>React</button></li><li><button class="skill" type="button" data-title="Spring Boot" data-note="Develop Java web applications and APIs." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-springboot.svg" alt=""></span>Spring Boot</button></li><li><button class="skill" type="button" data-title="Maven" data-note="Manage Java dependencies and builds." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-maven.svg" alt=""></span>Maven</button></li><li><button class="skill" type="button" data-title="Git" data-note="Track changes and compare versions of project code." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-git.svg" alt=""></span>Git</button></li><li><button class="skill" type="button" data-title="GitHub" data-note="Collaborate on academic repositories and publish portfolio projects." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-github.svg" alt=""></span>GitHub</button></li><li><button class="skill" type="button" data-title="Docker" data-note="Package consistent environments for the CipherNest challenges." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-docker.svg" alt=""></span>Docker</button></li><li><button class="skill" type="button" data-title="GitHub Actions" data-note="Run automated checks and compare Semgrep results across revisions." aria-haspopup="dialog"><span><img class="mark" src="./assets/logo-githubactions.svg" alt=""></span>GitHub Actions</button></li></ul></div></div><p class="knowledge"><strong>Applied knowledge</strong> · VLANs, access control lists, Dynamic ARP Inspection, FTP traffic analysis, deleted file recovery, session management, bcrypt and PCA.</p></section><section id="education"><h2>Education</h2><h3>Sri Lanka Institute of Information Technology</h3><p>Cyber Security undergraduate</p><p class="intro">Expected graduation · 2027</p><h3>Diplomas &amp; courses</h3><p>Diplomas in English and Information Technology · IDM Eastern Campus, Batticaloa</p></section>
-<section id="certificates"><h2>Certificates</h2><div class="certgrid"><article class="cert"><a aria-haspopup="dialog" data-title="Introduction to Cybersecurity" data-note="Cisco Networking Academy" data-preview="./assets/certificate-cybersecurity.jpg" href="./assets/certificate-cybersecurity.pdf" target="_blank" rel="noopener" aria-label="View Introduction to Cybersecurity certificate"><img src="./assets/certificate-cybersecurity.jpg" alt="Introduction to Cybersecurity certificate preview" loading="lazy"></a><div><p class="kicker">Cisco Networking Academy</p><h3>Introduction to Cybersecurity</h3><p>27 November 2026</p><a class="repo" href="./assets/certificate-cybersecurity.pdf" target="_blank" rel="noopener">View certificate PDF</a></div></article><article class="cert"><a aria-haspopup="dialog" data-title="Basics of Python" data-note="UniAthena · Cambridge International Qualifications, UK" data-preview="./assets/certificate-python.jpg" href="./assets/certificate-python.pdf" target="_blank" rel="noopener" aria-label="View Basics of Python certificate"><img src="./assets/certificate-python.jpg" alt="Basics of Python certificate preview" loading="lazy"></a><div><p class="kicker">UniAthena · Cambridge International Qualifications, UK</p><h3>Basics of Python</h3><p>27 November 2026</p><a class="repo" href="./assets/certificate-python.pdf" target="_blank" rel="noopener">View certificate PDF</a></div></article><article class="cert"><a aria-haspopup="dialog" data-title="Basics in Machine Learning" data-note="UniAthena · Cambridge International Qualifications, UK" data-preview="./assets/certificate-ml.jpg" href="./assets/certificate-ml.pdf" target="_blank" rel="noopener" aria-label="View Basics in Machine Learning certificate"><img src="./assets/certificate-ml.jpg" alt="Basics in Machine Learning certificate preview" loading="lazy"></a><div><p class="kicker">UniAthena · Cambridge International Qualifications, UK</p><h3>Basics in Machine Learning</h3><p>27 November 2026</p><a class="repo" href="./assets/certificate-ml.pdf" target="_blank" rel="noopener">View certificate PDF</a></div></article></div></section>
-<section id="terminal"><h2>Interactive terminal</h2><p class="section-note">Explore my portfolio using commands.</p><div class="terminal"><div class="terminal-bar"><span>● ● ●</span> guest@cyber-fusion</div><pre id="terminal-output" aria-live="polite">Welcome. Type help to get started.</pre><form id="terminal-form"><label for="terminal-input">guest:~$</label><input id="terminal-input" autocomplete="off" placeholder="help"><button>Run</button></form></div></section><section id="contact"><h2>Get in touch</h2><div class="contactlayout"><div class="direct"><h3>Direct enquiries</h3><p>For internship opportunities and project collaborations.</p><a href="mailto:sajeebarathsuntharalingam@gmail.com"><img class="mark" src="./assets/logo-gmail.svg" alt="">sajeebarathsuntharalingam@gmail.com</a><a href="https://wa.me/94750475386" target="_blank" rel="noopener"><img class="mark" src="./assets/logo-whatsapp.svg" alt="">WhatsApp · +94 75 047 5386</a><p>Dehiwala, Sri Lanka</p><h3>Scan to connect</h3><div class="qrgrid"><a href="https://sajeebarath.github.io/portfolio/"><img src="./assets/qr-portfolio.png" width="128" height="128" alt="Scan to open my Portfolio"><span>Portfolio</span></a><a href="https://www.linkedin.com/in/sajeebarath-suntharalingam-103887216"><img src="./assets/qr-linkedin.png" width="128" height="128" alt="Scan to open my LinkedIn"><span>LinkedIn</span></a><a href="https://github.com/Sajeebarath"><img src="./assets/qr-github.png" width="128" height="128" alt="Scan to open my GitHub"><span>GitHub</span></a></div></div>
-<div class="message-invite"><h3>Send a message</h3><p>Have an internship or project in mind? Write to me by email or WhatsApp.</p><button class="primary" type="button" id="compose" aria-haspopup="dialog">Write a message</button></div></div></section></main><button id="assistant-toggle" aria-controls="assistant-panel" aria-expanded="false">✦ Ask about me</button><aside id="assistant-panel" hidden aria-label="Portfolio assistant"><div class="assistant-head"><strong>Portfolio guide</strong><button id="assistant-close" aria-label="Close assistant">×</button></div><p>Choose a question or enter a keyword. This is a local, rule-based guide, not a live AI model.</p><div id="assistant-answer" aria-live="polite">How can I help you explore my work?</div><div class="assistant-options"><button data-question="projects">Projects</button><button data-question="skills">Skills</button><button data-question="internship">Internship</button><button data-question="education">Education</button></div><form id="assistant-form"><input id="assistant-input" aria-label="Your question" placeholder="Ask about Vaultline…"><button>Send</button></form></aside><footer class="signature"><button class="identity" type="button" data-profile aria-haspopup="dialog"><img src="./assets/sajeebarath-portrait.jpg" alt=""><span><strong>Sajeebarath Suntharalingam</strong><small>Cyber Security · Sri Lanka</small></span></button><div class="footlinks"><a href="https://www.instagram.com/_barath__613/" data-title="Instagram" data-note="Find me on Instagram as @_barath__613." aria-haspopup="dialog"><img class="mark" src="./assets/logo-instagram.svg" alt="">Instagram</a><a href="https://www.facebook.com/share/19y1Kh3R9f/" data-title="Facebook" data-note="Visit my Facebook profile." aria-haspopup="dialog"><img class="mark" src="./assets/logo-facebook.svg" alt="">Facebook</a><a href="https://github.com/Sajeebarath" data-title="GitHub" data-note="Academic projects and source code." aria-haspopup="dialog"><img class="mark" src="./assets/logo-github.svg" alt="">GitHub</a><a href="./assets/Sajeebarath_Suntharalingam_CV.pdf" download="Sajeebarath_Suntharalingam_CV.pdf"><b aria-hidden="true">↓</b>CV</a></div></footer><dialog id="composer" aria-labelledby="compose-title"><button type="button" class="closepop" aria-label="Close message form">×</button><h2 id="compose-title">Write a message</h2><form id="message-form" class="message"><div class="fields"><label>Your name<input name="sender" autocomplete="name" maxlength="100" required></label><label>Your email<input type="email" name="reply" autocomplete="email" maxlength="254" required></label></div><label>Subject<input name="topic" maxlength="120" required></label><label>Message<textarea name="message" rows="5" maxlength="2000" required></textarea></label><p>Choose where to open your draft, then send it in the app.</p><div class="actions"><button type="submit" value="whatsapp"><img class="mark" src="./assets/logo-whatsapp.svg" alt="">Open WhatsApp draft</button><button type="submit" value="email"><img class="mark" src="./assets/logo-gmail.svg" alt="">Open email draft</button></div></form></dialog>
-<dialog id="popover" aria-labelledby="pop-title"><button class="closepop" type="button" aria-label="Close popup">×</button><img class="popphoto" src="./assets/sajeebarath-portrait.jpg" alt="Sajeebarath at a lectern" hidden><img class="certpreview" hidden alt="Certificate preview"><img class="toolpreview" hidden alt=""><h2 id="pop-title"></h2><p class="popnote"></p><div class="case-content"></div><a class="poplink primary" hidden></a></dialog>
-<script type="application/octet-stream" id="cv-data">__CV_BYTES__</script><script>/* CLIENT */</script></body></html>
+    <a href="https://www.instagram.com/_barath__613/"
+      aria-label="Instagram" title="Instagram"
+      target="_blank" rel="noopener noreferrer">
+      <img class="mark" src="./assets/logo-instagram.svg" alt="">
+    </a>
+
+    <a href="https://www.facebook.com/share/19y1Kh3R9f/"
+      aria-label="Facebook" title="Facebook"
+      target="_blank" rel="noopener noreferrer">
+      <img class="mark" src="./assets/logo-facebook.svg" alt="">
+    </a>
+
+    <a href="https://github.com/Sajeebarath"
+      aria-label="GitHub" title="GitHub"
+      target="_blank" rel="noopener noreferrer">
+      <img class="mark" src="./assets/logo-github.svg" alt="">
+    </a>
+
+    <a href="./assets/Sajeebarath_Suntharalingam_CV.pdf"
+      download="Sajeebarath_Suntharalingam_CV.pdf"
+      aria-label="Download CV" title="Download CV">
+      <svg class="mark" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.8"
+        stroke-linecap="round" stroke-linejoin="round"
+        aria-hidden="true">
+        <path d="M12 3v12"/>
+        <path d="m7 10 5 5 5-5"/>
+        <path d="M5 20h14"/>
+      </svg>
+    </a>
+
+  </div>
+</footer>
+
+<dialog id="composer" aria-labelledby="compose-title">
+  <button type="button" class="closepop"
+    aria-label="Close message form">×</button>
+  <h2 id="compose-title">Write a message</h2>
+
+  <form id="message-form" class="message">
+    <div class="fields">
+      <label>Your name
+        <input name="sender" autocomplete="name" maxlength="100" required>
+      </label>
+      <label>Your email
+        <input type="email" name="reply" autocomplete="email"
+          maxlength="254" required>
+      </label>
+    </div>
+
+    <label>Subject
+      <input name="topic" maxlength="120" required>
+    </label>
+
+    <label>Message
+      <textarea name="message" rows="5" maxlength="2000" required></textarea>
+    </label>
+
+    <p>Choose where to open your draft, then send it in the app.</p>
+
+    <div class="actions">
+      <button type="submit" value="whatsapp">
+        <img class="mark" src="./assets/logo-whatsapp.svg" alt="">
+        Open WhatsApp draft
+      </button>
+      <button type="submit" value="email">
+        <img class="mark" src="./assets/logo-gmail.svg" alt="">
+        Open email draft
+      </button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="popover" aria-labelledby="pop-title">
+  <button class="closepop" type="button"
+    aria-label="Close popup">×</button>
+  <img class="popphoto" src="./assets/sajeebarath-portrait.jpg"
+    alt="Sajeebarath at a lectern" hidden>
+  <img class="certpreview" hidden alt="Certificate preview">
+  <img class="toolpreview" hidden alt="">
+  <h2 id="pop-title"></h2>
+  <p class="popnote"></p>
+  <div class="case-content"></div>
+  <a class="poplink primary" hidden></a>
+</dialog>
+
+<script type="application/octet-stream" id="cv-data">__CV_BYTES__</script>
+
+<script>/* CLIENT */</script>
+<script>
+/* ===== CYBER NAME MOUSE ENERGY ===== */
+
+(() => {
+  const name = document.querySelector('.hero-name');
+  if (!name) return;
+
+  name.addEventListener('pointermove', (event) => {
+    const rect = name.getBoundingClientRect();
+
+    const x = ((event.clientX - rect.left) / rect.width) * 100;
+    const y = ((event.clientY - rect.top) / rect.height) * 100;
+
+    name.style.setProperty('--energy-x', `${x}%`);
+    name.style.setProperty('--energy-y', `${y}%`);
+    name.classList.add('energy-active');
+  });
+
+  name.addEventListener('pointerleave', () => {
+    name.classList.remove('energy-active');
+  });
+})();
+</script>
+
+</body>
+</html>

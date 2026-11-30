@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151d0c"/><stop offset=".55" stop-color="#293416"/><stop offset="1" stop-color="#101a18"/></linearGradient>
+ <linearGradient id="lime"><stop stop-color="#eaff91"/><stop offset="1" stop-color="#70e6a5"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<circle cx="520" cy="245" r="200" fill="#c8f36a" opacity=".1" filter="url(#glow)"/>
+<g stroke="#d6ef78" opacity=".07"><path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960M100 0V540M200 0V540M300 0V540M400 0V540M500 0V540M600 0V540M700 0V540M800 0V540M900 0V540"/></g>
+<rect x="75" y="70" width="810" height="350" rx="23" fill="#1b2919" stroke="#9bbd5d" stroke-opacity=".55"/>
+<text x="115" y="112" fill="#e5f5b5" font-family="Arial" font-size="15" letter-spacing="3">DATA SCIENCE / DIMENSION REDUCTION</text>
+<path d="M180 350V155M180 350H815" fill="none" stroke="#d8e8a4" stroke-width="3"/>
+<g stroke="#78984e" opacity=".35"><path d="M180 200H815M180 275H815M340 155V350M500 155V350M660 155V350"/></g>
+<path d="M210 325C290 290 340 230 415 250S550 290 625 215 735 185 790 155" fill="none" stroke="url(#lime)" stroke-width="3" stroke-dasharray="7 8"/>
+<g fill="#e1fa85">
+ <circle cx="260" cy="305" r="9"/><circle cx="295" cy="285" r="7"/><circle cx="340" cy="268" r="8"/><circle cx="375" cy="248" r="7"/><circle cx="415" cy="255" r="8"/>
+</g>
+<g fill="#79e9a6">
+ <circle cx="470" cy="275" r="8"/><circle cx="505" cy="287" r="7"/><circle cx="550" cy="255" r="9"/><circle cx="590" cy="235" r="7"/><circle cx="625" cy="215" r="9"/><circle cx="675" cy="205" r="7"/><circle cx="720" cy="185" r="9"/><circle cx="770" cy="160" r="8"/>
+</g>
+<g fill="none" stroke="#e7ff9c" stroke-width="2" opacity=".65"><ellipse cx="335" cy="276" rx="105" ry="49" transform="rotate(-25 335 276)"/><ellipse cx="660" cy="205" rx="120" ry="45" transform="rotate(-25 660 205)"/></g>
+<text x="115" y="390" fill="#b8d28b" font-family="Arial" font-size="13">PC1 / EXPLAINED VARIANCE</text>
+<text x="800" y="390" fill="#b8d28b" font-family="Arial" font-size="13" text-anchor="end">PC2</text>
+<rect x="700" y="125" width="145" height="40" rx="10" fill="#314422" stroke="#a9d46b"/>
+<text x="772" y="151" fill="#efffc9" font-family="Arial" font-size="13" text-anchor="middle">PCA / 2D VIEW</text>
+<text x="75" y="475" fill="#f1ffd8" font-family="Arial" font-size="35" font-weight="bold" letter-spacing="4">MUSHROOM ANALYSIS</text>
+<text x="78" y="505" fill="#b8d77b" font-family="Arial" font-size="14" letter-spacing="3">MACHINE LEARNING / PCA / DATA VISUALISATION</text>
+</svg>
