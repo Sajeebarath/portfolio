@@ -1131,28 +1131,35 @@ Type help to get started.</pre>
 
 
 <style id="light-footer-icon-visibility-fix">
-/* Keep footer brand icons visible above the Light-mode glass treatment. */
-body.light .footlinks a[aria-label="Instagram"] {
-  background:linear-gradient(135deg,#833ab4,#e1306c,#fd8d32) !important;
+/* Match the dark-theme footer brand buttons exactly in light mode. */
+body.light footer .footlinks > a[aria-label="Instagram"] {
+  background-color:#e1306c !important;
+  background-image:linear-gradient(135deg,#833ab4,#e1306c,#fd8d32) !important;
   border:1px solid #b52d79 !important;
 }
-body.light .footlinks a[aria-label="Facebook"] {
-  background:#1877f2 !important;
+body.light footer .footlinks > a[aria-label="Facebook"] {
+  background-color:#1877f2 !important;
+  background-image:none !important;
   border:1px solid #125ec4 !important;
 }
-body.light .footlinks a[aria-label="GitHub"] {
-  background:#303b4c !important;
+body.light footer .footlinks > a[aria-label="GitHub"] {
+  background-color:#303b4c !important;
+  background-image:none !important;
   border:1px solid #202a38 !important;
 }
-body.light .footlinks a[aria-label="Instagram"] .mark,
-body.light .footlinks a[aria-label="Facebook"] .mark,
-body.light .footlinks a[aria-label="GitHub"] .mark {
+body.light footer .footlinks > a[aria-label="Instagram"] .mark,
+body.light footer .footlinks > a[aria-label="Facebook"] .mark,
+body.light footer .footlinks > a[aria-label="GitHub"] .mark {
+  display:block !important;
   width:1.35rem !important;
   height:1.35rem !important;
   padding:0 !important;
+  margin:0 !important;
   background:transparent !important;
   filter:brightness(0) invert(1) !important;
+  -webkit-filter:brightness(0) invert(1) !important;
   opacity:1 !important;
+  visibility:visible !important;
 }
 </style>
 
