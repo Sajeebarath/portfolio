@@ -185,6 +185,71 @@ header {
   }
 }
 </style>
+
+<style id="accessibility-polish">
+/* Accessible, consistent footer and project-card palette */
+.footlinks { gap: .7rem; }
+.footlinks a[aria-label="Instagram"],
+.footlinks a[aria-label="Facebook"],
+.footlinks a[aria-label="GitHub"] {
+  width: 2.75rem; height: 2.75rem; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%; border: 1px solid transparent;
+  box-shadow: 0 3px 12px rgba(20,35,65,.16);
+}
+.footlinks a[aria-label="Instagram"] { background: linear-gradient(135deg,#833ab4,#e1306c,#fd8d32); border-color:#b52d79; }
+.footlinks a[aria-label="Facebook"] { background:#1877f2; border-color:#125ec4; }
+.footlinks a[aria-label="GitHub"] { background:#303b4c; border-color:#202a38; }
+.footlinks a[aria-label="Instagram"] .mark,
+.footlinks a[aria-label="Facebook"] .mark,
+.footlinks a[aria-label="GitHub"] .mark {
+  width:1.35rem; height:1.35rem; filter:brightness(0) invert(1);
+}
+.footlinks a[aria-label="Download CV"] {
+  width:auto; min-width:9.4rem; height:2.75rem; padding:0 1rem;
+  display:inline-flex; flex-direction:row; align-items:center; justify-content:center; gap:.55rem;
+  border-radius:2rem; color:#fff; background:#1769aa; border:1px solid #0d568f;
+  font-weight:700; box-shadow:0 3px 12px rgba(20,35,65,.18);
+}
+.footlinks a[aria-label="Download CV"] .mark { width:1.2rem; height:1.2rem; color:currentColor; }
+.footlinks a:focus-visible { outline:3px solid #0b82bd; outline-offset:3px; }
+
+/* Keep project-card text hierarchy calm and readable in both themes */
+#projects .card .tag {
+  color:#315b78; background:#e7f1f8; border:1px solid #c7dce9;
+  font-weight:650; letter-spacing:.01em; text-shadow:none;
+}
+#projects .card h3 { color:var(--ink); text-shadow:none; }
+#projects .card p { color:var(--muted); text-shadow:none; opacity:1; }
+#projects .card .repo,
+#projects .card .case-open { color:var(--accent); text-shadow:none; }
+#projects .card .case-open { border-color:var(--line); background:var(--panel); }
+body.light #projects .card {
+  background:linear-gradient(145deg,#fff,#f5f7fb);
+  border-color:#d5deea; box-shadow:0 8px 22px rgba(36,55,85,.08);
+}
+body.light #projects .card .tag {
+  color:#28516c; background:#e8f2f8; border-color:#c9dce8;
+}
+body.light #projects .card h3 { color:#172b45 !important; }
+body.light #projects .card p { color:#46566b !important; }
+body.light #projects .card .repo { color:#175b91 !important; }
+body.light #projects .card .case-open {
+  color:#174f7a !important; background:#edf4fa; border-color:#c7d8e7;
+}
+body.light .footlinks a[aria-label="Instagram"],
+body.light .footlinks a[aria-label="Facebook"],
+body.light .footlinks a[aria-label="GitHub"] {
+  box-shadow:0 3px 12px rgba(20,35,65,.2);
+}
+body.light .footlinks a[aria-label="Download CV"] { color:#fff !important; background:#1769aa; }
+@media (max-width:420px) {
+  .footlinks { justify-content:center; flex-wrap:wrap; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .footlinks a { transition:none !important; }
+}
+</style>
 </head>
 
 
@@ -928,6 +993,7 @@ Type help to get started.</pre>
         <path d="m7 10 5 5 5-5"/>
         <path d="M5 20h14"/>
       </svg>
+      <span>Download CV</span>
     </a>
 
   </div>
