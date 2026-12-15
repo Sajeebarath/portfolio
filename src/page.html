@@ -250,6 +250,56 @@ body.light .footlinks a[aria-label="Download CV"] { color:#fff !important; backg
   .footlinks a { transition:none !important; }
 }
 </style>
+
+<style id="project-readability-final">
+/* One calm, consistent project palette: no competing neon accents */
+#projects .card h3 { font-size:1.18rem !important; line-height:1.38 !important; letter-spacing:-.015em !important; }
+#projects .card h3::before { color:#4b7190 !important; font-size:.78em !important; font-weight:700 !important; }
+#projects .card .tag {
+  color:#31536d !important; background:#e8f0f6 !important;
+  border:1px solid #cbd9e5 !important; font-size:.88rem !important;
+  font-weight:650 !important; line-height:1.45 !important;
+  letter-spacing:0 !important; padding:.42rem .75rem !important;
+}
+#projects .card p {
+  color:#394b60 !important; font-size:1rem !important;
+  line-height:1.72 !important; font-weight:450 !important;
+}
+#projects .card .case-open,
+#projects .card .repo,
+#projects .card .case-open:hover,
+#projects .card .repo:hover {
+  color:#174f78 !important; background:#edf4f8 !important;
+  border:1px solid #bfd1df !important; font-size:.96rem !important;
+  font-weight:650 !important; line-height:1.45 !important;
+  text-shadow:none !important; box-shadow:none !important;
+}
+#projects .card .case-open:hover,
+#projects .card .repo:hover { background:#e2edf5 !important; border-color:#8eabc1 !important; }
+body.light #projects .card {
+  background:#fff !important; border-color:#d5deea !important;
+  box-shadow:0 8px 22px rgba(36,55,85,.08) !important;
+}
+body.light #projects .card h3 { color:#172b45 !important; }
+body.light #projects .card p { color:#394b60 !important; }
+body:not(.light) #projects .card .tag {
+  color:#c8e3f3 !important; background:#1b3042 !important;
+  border-color:#36566d !important;
+}
+body:not(.light) #projects .card h3::before { color:#79b6d8 !important; }
+body:not(.light) #projects .card .case-open,
+body:not(.light) #projects .card .repo,
+body:not(.light) #projects .card .case-open:hover,
+body:not(.light) #projects .card .repo:hover {
+  color:#b9d9ec !important; background:#172b3b !important;
+  border-color:#35546a !important;
+}
+@media(max-width:740px) {
+  #projects .card h3 { font-size:1.12rem !important; }
+  #projects .card p { font-size:.98rem !important; }
+  #projects .card .case-open,#projects .card .repo { font-size:.94rem !important; }
+}
+</style>
 </head>
 
 
